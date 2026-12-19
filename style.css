@@ -15,7 +15,6 @@ img,canvas,svg{display:block}
 .bar .w{display:flex;align-items:center;gap:30px;min-height:54px}
 .bar a{text-decoration:none;padding-block:8px}
 .bar .me{display:flex;align-items:center;gap:11px;color:var(--ink);margin-right:auto;font-size:1.05rem;white-space:nowrap}
-.me i{width:28px;height:28px;border-radius:7px;background:#2a292d;color:#fbd561;font:400 17px/27px Pacifico,cursive;text-align:center}
 .bar nav{display:flex;gap:30px}.bar nav a:hover,.bar nav a[aria-current]{color:var(--ink)}
 .sky{display:flex;align-items:center;gap:7px;border:0;background:var(--pill);border-radius:99px;padding:5px 14px 5px 11px;min-width:88px}
 .sky:hover{background:#e4e2df}.sky svg{width:17px}
